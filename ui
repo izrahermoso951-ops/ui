@@ -1,0 +1,17 @@
+<div class="library-card">
+  <div class="image-wrapper">
+    <img src="book-cover.jpg" alt="Title">
+    <span class="badge">New</span>
+  </div>
+  
+  <div class="content">
+    <h3>The Great Gatsby</h3>
+    <p>F. Scott Fitzgerald</p>
+    
+    <div class="progress-container">
+      <div class="progress-bar" style="width: 65%;"></div>
+    </div>
+    
+    <button class="primary-btn">Open</button>
+  </div>
+</div>
